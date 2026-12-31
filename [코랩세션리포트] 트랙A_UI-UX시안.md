@@ -2,7 +2,7 @@
 
 - **일시:** 2026-12-22
 - **참여자:** 송국
-- **저장소 URL:** `https://github.com/ksolgae/Codyssey_AInative_4-1.git`
+- **저장소 URL:** `https://github.com/ksolgae/Ainative_4-1.git`
 
 
 | 이름 | 조 |
